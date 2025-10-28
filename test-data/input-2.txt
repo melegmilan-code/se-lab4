@@ -1,0 +1,5 @@
+#Első lövés: primary
+GT4500,1,0,1,0
+TORPEDO,ALL
+#Második lövés: secondary üres, visszavált primary-ra
+TORPEDO,ALL
